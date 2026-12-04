@@ -14,7 +14,7 @@ Important details from meetings, calls and conversations get lost. Wearable reco
 - Call cliff-notes from the phone's own call recordings
 
 ## Status
-Phase 0: research, plan and team brief done. Note-merge test cases are written. App code starts next.
+As of 4 December 2026, this is past "app code starts next." The private source now includes Watch and phone app work, notes and vault handling, and related services, along with the original research and plan documents. Phase 0/1 acceptance work continues; this is not a finished product. This showcase does not include source code.
 
 ## Architecture
 ```mermaid
